@@ -1,19 +1,12 @@
 ## Namaste, I'm Debit Khadayat 👨🏻‍💻
 
-<!--
-**khadayatdebit/khadayatdebit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a computer science graduate from Nepal,
+💻 passionate Java Full Stack Developer in making,
+focused on building scalable and user-friendly web applications.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on Java
+- 🌱 I’m currently learning Java Full Stack
+- 💬 Ask me about Java Development
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/its.davidkhadayat) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/in/debit-khadayat) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khadayatdavid247@gmail.com) 
@@ -24,6 +17,13 @@ Here are some ideas to get you started:
 ![](https://github-readme-stats.shion.dev/api?username=khadayatdebit&theme=algolia&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=khadayatdebit&theme=algolia&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=khadayatdebit&theme=algolia&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+</div><br>
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
